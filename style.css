@@ -1,0 +1,40 @@
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#151515);--ink:light-dark(#161616,#ededed);--soft:light-dark(#5c5c5c,#a9a9a9);--line:light-dark(#dedede,#363636);--accent:light-dark(#c2182b,#ff7a85)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.75 "IBM Plex Sans Hebrew",Arial,sans-serif;overflow-x:clip}
+header,main,footer{max-width:680px;margin-inline:auto;padding-inline:20px}
+a{color:inherit;text-decoration-color:var(--accent);text-decoration-thickness:2px;text-underline-offset:5px}
+a:hover{color:var(--accent)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0 24px;padding-block:20px}
+header a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none}
+header>a{font-weight:700}
+nav{display:flex;gap:20px;font-size:16px}
+
+h1{font-size:clamp(34px,7vw,50px);line-height:1.12;font-weight:700;margin:0 0 20px;text-wrap:balance}
+h2{font-size:25px;line-height:1.3;font-weight:700;margin:48px 0 12px;text-wrap:balance}
+p{margin:0 0 18px}
+li{margin-bottom:8px}
+.intro{padding-block:clamp(40px,9vw,88px)}
+.intro p{font-size:21px;line-height:1.6;color:var(--soft);margin:0}
+.meta{font-size:15px;color:var(--soft);margin:0 0 8px}
+
+.posts{border-top:1px solid var(--line)}
+.posts article{padding-block:28px;border-bottom:1px solid var(--line)}
+.posts h3{font-size:25px;line-height:1.3;margin:0 0 8px}
+.posts h3 a{text-decoration:none}
+.posts p:last-child{margin:0}
+
+.post{padding-top:clamp(28px,6vw,56px)}
+.answer{font-size:21px;line-height:1.6;margin-block:28px;padding-block:24px;border-block:1px solid var(--line)}
+figure{margin:32px 0}
+figcaption{font-weight:700;margin-bottom:16px}
+.bar{margin-bottom:16px}
+.bar i{display:block;height:20px;background:var(--ink);margin-top:4px}
+.bar.false i{background:var(--accent)}
+.source{font-size:16px}
+
+footer{margin-top:72px;padding-block:28px 48px;font-size:15px;color:var(--soft)}
+footer p{border-top:1px solid var(--line);padding-top:24px;margin:0}

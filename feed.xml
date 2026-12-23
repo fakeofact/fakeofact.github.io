@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+<channel>
+  <title>פייק או פקט? בואו לחקור איתי</title>
+  <link>https://fakeofact.github.io/</link>
+  <description>סיכומי מחקרים בעברית על פייק ניוז ומיסאינפורמציה</description>
+  <language>he</language>
+  <atom:link href="https://fakeofact.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+  <item>
+    <title>נעים מאד, אני אורית</title>
+    <link>https://fakeofact.github.io/posts/welcome.html</link>
+    <guid>https://fakeofact.github.io/posts/welcome.html</guid>
+    <pubDate>Wed, 23 Dec 2026 23:00:00 +0200</pubDate>
+    <description>על מה הבלוג פייק או פקט, ולמה אני חוקרת מיסאינפורמציה.</description>
+  </item>
+</channel>
+</rss>
