@@ -21,13 +21,12 @@ li{margin-bottom:8px}
 .intro p{font-size:21px;line-height:1.6;color:var(--soft);margin:0}
 .meta{font-size:15px;color:var(--soft);margin:0 0 8px}
 
-.posts{border-top:1px solid var(--line)}
-.posts article{padding-block:28px;border-bottom:1px solid var(--line)}
+.posts article{padding:0 24px 24px;margin-bottom:36px;border:1px solid var(--ink);border-radius:6px;overflow:hidden}
 .posts h3{font-size:25px;line-height:1.3;margin:0 0 8px}
 .posts h3 a{text-decoration:none}
 .posts p:last-child{margin:0}
-main img{border:1px solid #161616}
-.posts img{display:block;width:100%;height:auto;margin-bottom:20px;border-radius:6px}
+main img{border:1px solid var(--ink)}
+.posts img{display:block;width:calc(100% + 48px);max-width:none;height:auto;margin:0 -24px 20px;border-width:0 0 1px}
 
 .post{padding-top:clamp(28px,6vw,56px)}
 .post h3{font-size:20px;line-height:1.4;margin:28px 0 6px}
