@@ -31,6 +31,7 @@ li{margin-bottom:8px}
 .post{padding-top:clamp(28px,6vw,56px)}
 .post h3{font-size:20px;line-height:1.4;margin:28px 0 6px}
 .answer{font-size:21px;line-height:1.6;margin-block:28px;padding-block:24px;border-block:1px solid var(--line)}
+.answer p:last-child{margin:0}
 figure{margin:32px 0}
 figcaption{font-weight:700;margin-bottom:16px}
 .bar{margin-bottom:16px}
