@@ -26,8 +26,10 @@ li{margin-bottom:8px}
 .posts h3{font-size:25px;line-height:1.3;margin:0 0 8px}
 .posts h3 a{text-decoration:none}
 .posts p:last-child{margin:0}
+.posts img{display:block;width:100%;height:auto;margin-bottom:20px;border-radius:6px}
 
 .post{padding-top:clamp(28px,6vw,56px)}
+.post h3{font-size:20px;line-height:1.4;margin:28px 0 6px}
 .answer{font-size:21px;line-height:1.6;margin-block:28px;padding-block:24px;border-block:1px solid var(--line)}
 figure{margin:32px 0}
 figcaption{font-weight:700;margin-bottom:16px}
