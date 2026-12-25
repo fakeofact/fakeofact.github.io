@@ -40,4 +40,5 @@ figcaption{font-weight:700;margin-bottom:16px}
 .source{font-size:16px}
 
 footer{margin-top:72px;padding-block:28px 48px;font-size:15px;color:var(--soft)}
-footer p{border-top:1px solid var(--line);padding-top:24px;margin:0}
+footer p{margin:0 0 10px}
+footer p:first-child{border-top:1px solid var(--line);padding-top:24px}
